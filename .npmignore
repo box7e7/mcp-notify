@@ -1,0 +1,14 @@
+# Source files (dist is published)
+src/
+tests/
+
+# Config files
+tsconfig.json
+jest.config.js
+.eslintrc.js
+
+# Dev files
+.git/
+.github/
+.vscode/
+*.log
